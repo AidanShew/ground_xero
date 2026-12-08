@@ -1,8 +1,11 @@
 instance_destroy(other);
+
+var sound=choose(snd_explosion_normal, snd_explosion_high, snd_explosion_low, snd_explosion_lower);
+audio_play_sound(sound, 1, false);
+	
+	
 if (other.red == self.red) {
-	enemy_health--;
-	var sound=choose(snd_explosion_normal, snd_explosion_high, snd_explosion_low, snd_explosion_lower);
-	audio_play_sound(sound, 1, false);
+	enemy_health -= other.damage;
 }
 
 if (enemy_health<=0) {

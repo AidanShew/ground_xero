@@ -18,7 +18,7 @@ if ( !instance_exists(obj_player_thruster_left) ) instance_create_layer(x,y, "In
 if ( !instance_exists(obj_player_thruster_right) ) instance_create_layer(x,y, "Instances", obj_player_thruster_right);
 if ( !instance_exists(obj_player_guns) ) instance_create_layer(x,y, "Instances", obj_player_guns);
 
-instance_create_layer(x, y, "Instances", obj_multiplier);
+//instance_create_layer(x, y, "Instances", obj_multiplier); // Creates multiplier feature, unused for now
 
 image_speed = 1;
 
@@ -28,9 +28,8 @@ image_speed = 1;
 bullet_amplitude=20;
 fire_counter=0;
 
-//Damage
-multiplier=1;
-damage=1;
+//Multiplier
+multiplier = 1;
 
 //Combos
 default_combo_timer=90;

@@ -174,6 +174,7 @@ function scr_create_enemy_soldier(amount, move_type, attack_type=noone, red=noon
 			enemy.speed = pack_iteration>=2 ? 15 : 10;
 			enemy.move_type=move_type;
 			enemy.attack_type=attack_type;
+			enemy.enemy_health = 20;
 			enemy.y= i==0 ? -50 : -150;
 			
 			if (i==0) enemy.x=650;
@@ -187,6 +188,7 @@ function scr_create_enemy_soldier(amount, move_type, attack_type=noone, red=noon
 			enemy.speed = pack_iteration>=2 ? 15 : 10;
 			enemy.attack_type=attack_type;
 			enemy.move_type=MOVE.PACK_RIGHT;
+			enemy.enemy_health = 20;
 			enemy.y= i==0 ? -50 : -150;
 			
 			if (i==0) enemy.x=1270;
@@ -232,6 +234,7 @@ function scr_create_enemy_soldier(amount, move_type, attack_type=noone, red=noon
 			enemy.image_angle=enemy.direction;
 			enemy.move_type=move_type;
 			enemy.revolver_right=true;
+			enemy.enemy_health = 20;
 			array_push(obj_controller_revolver_right.revolver_soldiers, enemy);
 			break;
 			
@@ -273,6 +276,7 @@ function scr_create_enemy_soldier(amount, move_type, attack_type=noone, red=noon
 			enemy.image_angle=enemy.direction;
 			enemy.move_type=move_type;
 			enemy.revolver_right=false;
+			enemy.enemy_health = 20;
 			array_push(obj_controller_revolver_left.revolver_soldiers, enemy);
 			break;
 						
@@ -306,6 +310,7 @@ function scr_create_enemy_soldier(amount, move_type, attack_type=noone, red=noon
 			enemy.image_angle=270;
 			enemy.move_type=move_type;
 			enemy.attack_type=ATTACK.SPREAD;
+			enemy.enemy_health = 20;
 			self.move_timer=480;
 			break;
 		}
