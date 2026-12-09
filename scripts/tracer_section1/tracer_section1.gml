@@ -4,7 +4,7 @@ function tracer_section1(){
 
 	if (--tracer_section_spawn_timer>0&&tracer_section_spawn_timer%5==0) {
 		if (tracer_section_spawn_timer>1500) { //Center Double Helix
-			tracer_create(
+			scr_create_enemy_tracer(
 			1, 
 			TRACER_MOVE.FROM_TOP, 
 			tracer_section_spawn_timer%2==0 ? TRACER_ALIGN.RIGHT : TRACER_ALIGN.LEFT, 
@@ -32,7 +32,7 @@ function tracer_section1(){
 		}
 	
 		else if (1500>=tracer_section_spawn_timer&&tracer_section_spawn_timer>1000) {
-			tracer_create(
+			scr_create_enemy_tracer(
 			1, 
 			tracer_section_spawn_timer%2==0 ? TRACER_MOVE.FROM_BOTTOM : TRACER_MOVE.FROM_TOP, 
 			tracer_section_spawn_timer%2==0 ? TRACER_ALIGN.RIGHT : TRACER_ALIGN.LEFT, 
@@ -59,7 +59,7 @@ function tracer_section1(){
 			}
 		}
 		else if (1000>=tracer_section_spawn_timer&&tracer_section_spawn_timer>500) {
-			tracer_create(
+			scr_create_enemy_tracer(
 			1, 
 			tracer_section_spawn_timer%2==0 ? TRACER_MOVE.FROM_RIGHT : TRACER_MOVE.FROM_LEFT, 
 			TRACER_ALIGN.RIGHT, 
@@ -86,7 +86,7 @@ function tracer_section1(){
 			}
 		}
 		else if (500>=tracer_section_spawn_timer) {
-			tracer_create(
+			scr_create_enemy_tracer(
 			1, 
 			tracer_section_spawn_timer%2==0 ? TRACER_MOVE.FROM_TOP : TRACER_MOVE.FROM_BOTTOM, 
 			tracer_section_spawn_timer%2==0 ? TRACER_ALIGN.RIGHT : TRACER_ALIGN.LEFT, 

@@ -1,8 +1,8 @@
 if (!spawned) {
-	scr_create_enemy_treclops();
+	//scr_create_enemy_treclops();
 	//create_cross();
 	//create_single_spiral();
-	
+
 	spawned=true;
 }
 //create_pack();

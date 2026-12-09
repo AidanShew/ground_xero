@@ -1,1 +1,0 @@
-scr_ui_create_stars();

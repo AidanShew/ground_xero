@@ -216,6 +216,7 @@
     {"name":"spr_treclops_red_bullet_temp","order":5,"path":"sprites/spr_treclops_red_bullet_temp/spr_treclops_red_bullet_temp.yy",},
     {"name":"spr_treclops_temp_1","order":3,"path":"sprites/spr_treclops_temp_1/spr_treclops_temp_1.yy",},
     {"name":"spr_treclops_temp","order":1,"path":"sprites/spr_treclops_temp/spr_treclops_temp.yy",},
+    {"name":"spr_warning","order":1,"path":"sprites/spr_warning/spr_warning.yy",},
     {"name":"spr_whirlpool_hit","order":4,"path":"sprites/spr_whirlpool_hit/spr_whirlpool_hit.yy",},
   ],
 }

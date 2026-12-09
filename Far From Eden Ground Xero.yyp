@@ -498,6 +498,7 @@
     {"id":{"name":"spr_treclops_red_bullet_temp","path":"sprites/spr_treclops_red_bullet_temp/spr_treclops_red_bullet_temp.yy",},},
     {"id":{"name":"spr_treclops_temp_1","path":"sprites/spr_treclops_temp_1/spr_treclops_temp_1.yy",},},
     {"id":{"name":"spr_treclops_temp","path":"sprites/spr_treclops_temp/spr_treclops_temp.yy",},},
+    {"id":{"name":"spr_warning","path":"sprites/spr_warning/spr_warning.yy",},},
     {"id":{"name":"spr_whirlpool_full_ani","path":"sprites/spr_whirlpool_full_ani/spr_whirlpool_full_ani.yy",},},
     {"id":{"name":"spr_whirlpool_full","path":"sprites/spr_whirlpool_full/spr_whirlpool_full.yy",},},
     {"id":{"name":"spr_whirlpool_hit","path":"sprites/spr_whirlpool_hit/spr_whirlpool_hit.yy",},},
