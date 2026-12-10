@@ -10,7 +10,7 @@
   "overriddenProperties":[],
   "parent":{
     "name":"Other Objects",
-    "path":"folders/Objects/Other Objects.yy",
+    "path":"folders/Unused Assets/Unused Objects/Other Objects.yy",
   },
   "parentObjectId":null,
   "persistent":false,

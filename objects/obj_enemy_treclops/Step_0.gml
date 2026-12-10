@@ -1,7 +1,12 @@
 tre_polarity_switch();
 tre_update_phase();
 
-show_debug_message("Treclops Health: "+string(enemy_health)+"/"+string(starting_enemy_health));
+//show_debug_message("Treclops Health: "+string(enemy_health)+"/"+string(starting_enemy_health));
+show_debug_message("Polarity Timer: "+string(polarity_timer));
+show_debug_message("Attack Type: "+string(attack_type));
+show_debug_message("Tre Polarity: "+string(red));
+show_debug_message("Left Hand Polarity: "+string(obj_enemy_treclops_hand_left.red));
+show_debug_message("Right Hand Polarity: "+string(obj_enemy_treclops_hand_right.red) + "\n");
 
 switch (attack_type) {
 	case (TRECLOPS_ATTACK.STAR):
@@ -13,7 +18,7 @@ switch (attack_type) {
 	break;	
 	
 	case (TRECLOPS_ATTACK.FULL_RAIN):
-		if (rain_timer<offset) attack_full_rain(false);
+		if (rain_timer < offset) attack_full_rain(false);
 	break;	
 	
 	case (TRECLOPS_ATTACK.DESPERATE):

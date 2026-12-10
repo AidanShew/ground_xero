@@ -2,7 +2,7 @@ starting_enemy_health=300;
 enemy_health=starting_enemy_health;
 red=false;
 x=room_width/2;
-y=-50;
+y=-200;
 
 instance_create_layer(x,y,"Instances", obj_enemy_treclops_eye);
 

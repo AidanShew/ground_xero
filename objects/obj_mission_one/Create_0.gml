@@ -50,4 +50,5 @@ retreat_timer = 540;
 
 tracer_spawned = false;
 
+timer_tre_delay = 60;
 treclops_spawned=false;

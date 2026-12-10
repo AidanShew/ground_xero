@@ -1,0 +1,1 @@
+draw_sprite_ext(spr_whirlpool, 0, x, y, 0.1+sprite_scale, 0.1+sprite_scale, 0, c_black, 1);

@@ -93,7 +93,12 @@ switch (section) {
 	break;
 	
 	case (10):
-		scr_create_enemy_treclops();
+		if (timer_tre_delay > 0) timer_tre_delay--;
+		else if (!ind_start_tre) { 
+			ind_start_tre = true;
+			scr_tre_intro();
+		}
+		
 		if (treclops_spawned && !instance_exists(obj_enemy_treclops)) {
 			section++;
 		}
@@ -101,5 +106,5 @@ switch (section) {
 	
 	case (11):
 		instance_destroy(self);
-		break;
+	break;
 }

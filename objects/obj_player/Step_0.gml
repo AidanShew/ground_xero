@@ -21,7 +21,6 @@ var ctrl_up = keyboard_check(ord("W"));
 var ctrl_down = keyboard_check(ord("S"));
 var ctrl_fire = keyboard_check(ord("I"));
 var ctrl_switch = keyboard_check_released(ord("J"));
-show_debug_message("Ctrl_switch: "+string(ctrl_switch));
 
 //If negative, player is moving left
 move_x = ctrl_right - ctrl_left;
