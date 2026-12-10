@@ -1,4 +1,4 @@
-show_debug_message("Scrolling Text Created");
+depth = -100
 x_speed=5;
 
 messages=ds_list_create();

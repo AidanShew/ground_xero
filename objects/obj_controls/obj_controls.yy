@@ -2,15 +2,15 @@
   "$GMObject":"",
   "%Name":"obj_controls",
   "eventList":[
-    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":8,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
     {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":0,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
+    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":64,"eventType":8,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
   ],
   "managed":true,
   "name":"obj_controls",
   "overriddenProperties":[],
   "parent":{
-    "name":"Unused Objects",
-    "path":"folders/Unused Assets/Unused Objects.yy",
+    "name":"Menu Buttons",
+    "path":"folders/Objects/Menu Buttons.yy",
   },
   "parentObjectId":null,
   "persistent":false,

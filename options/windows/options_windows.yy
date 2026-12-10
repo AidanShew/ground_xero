@@ -13,7 +13,7 @@
   "option_windows_display_cursor":true,
   "option_windows_display_name":"FFE: GX DEV",
   "option_windows_enable_steam":false,
-  "option_windows_executable_name":"Oxygen 2.0.0 Beta1.exe",
+  "option_windows_executable_name":"FFEGX DEV BETA",
   "option_windows_icon":"${options_dir}/windows/icons/icon.ico",
   "option_windows_installer_finished":"${base_options_dir}/windows/installer/finished.bmp",
   "option_windows_installer_header":"${base_options_dir}/windows/installer/header.bmp",

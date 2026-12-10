@@ -53,7 +53,7 @@ default_pup_time=300
 pup_timer=default_pup_time;
 
 //Immunity
-immunity=true;
+immunity=false;
 
 default_immunity_timer=120;
 immunity_timer=default_immunity_timer;

@@ -1,6 +1,8 @@
 function scr_player_death(){
-	effect_create_above(ef_firework, x, y, 1, c_white);
+	// "Handoff" that creates Death Screen object which prompts player to respawn or return to the menu.
+	instance_create_layer(x,y,"Instances", obj_death_screen);
+	instance_destroy(obj_player_thruster_left);
+	instance_destroy(obj_player_thruster_right);
+	instance_destroy(obj_player_guns);
 	instance_destroy(obj_player);
-	obj_mission_one.section = 0;
-	room = rm_mission_one;
 }

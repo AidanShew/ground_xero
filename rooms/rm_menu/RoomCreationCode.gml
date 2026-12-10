@@ -9,3 +9,5 @@ if (!instance_exists(obj_main_menu)) { instance_create_layer(0,0,"Instances",obj
 if (!instance_exists(obj_pause_manager)) { instance_create_layer(0,0,"Instances", obj_pause_manager);  }
 	
 if (!instance_exists(obj_ratio)) { instance_create_layer(0,0,"Instances", obj_ratio); }
+
+if (!instance_exists(obj_controls)) { instance_create_layer(0,0,"Instances", obj_controls); }

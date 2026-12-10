@@ -32,8 +32,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"spr_player_puppet2",
-    "path":"sprites/spr_player_puppet2/spr_player_puppet2.yy",
+    "name":"spr_player_blue_shell_small",
+    "path":"sprites/spr_player_blue_shell_small/spr_player_blue_shell_small.yy",
   },
   "spriteMaskId":null,
   "visible":true,

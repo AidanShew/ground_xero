@@ -1,16 +1,13 @@
-draw_set_color(make_color_rgb(255, 255, 255));
-
-draw_set_halign(fa_center);
-
-draw_set_font(ft_menu);
-
-draw_text(room_width*0.5, room_height*.3, "You Died!");
-
-if (red_opacity>=0.5&&!instance_exists(obj_button_quit)&&!instance_exists(obj_button_menu)) {
+if (red_opacity >= 0.5 && !instance_exists(obj_button_respawn) && !instance_exists(obj_button_menu) && !instance_exists(obj_button_quit)) {
 
 	draw_set_alpha(1);
 
-	instance_create_layer(352, 960, "Instances", obj_button_quit);
+	instance_create_layer(384, 576, "Instances", obj_button_respawn);
+	obj_button_respawn.depth = -10000000;
 
-	instance_create_layer(352, 192, "Instances", obj_button_menu);
+	instance_create_layer(512, 736, "Instances", obj_button_menu);
+	obj_button_menu.depth = -10000000;
+	
+	instance_create_layer(640, 896, "Instances", obj_button_quit);
+	obj_button_quit.depth = -10000000;
 }

@@ -1,7 +1,8 @@
 function attack_hand_swoop(left){	
 	if (ready) {
 		if (follow_timer>0) {
-			y=obj_player.y;
+			if (instance_exists(obj_player)) y=obj_player.y;
+			else y = room_height/2;
 			speed_ticker=0;
 			if (instance_exists(obj_player)) follow_timer--;
 		}
