@@ -105,7 +105,7 @@ switch (tracer_phase) {
 		}
 		
 		if (!triond_spawned) {
-			scr_create_trio_nd();
+			scr_scr_create_trio_nd();
 			triond_spawned=true;
 		}
 	break;

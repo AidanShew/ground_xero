@@ -24,7 +24,7 @@ switch (section) {
 	
 	case (3):
 		if (!trio_spawned) {
-			create_trio();
+			scr_create_trio();
 			trio_spawned=true;
 		}
 		else if (!instance_exists(obj_controller_trio)) section++;
@@ -49,7 +49,7 @@ switch (section) {
 	break;
 	
 	case (5):
-		create_circuit();
+		scr_create_circuit();
 		if (circuit_spawn_timer<=-400) section++;
 	break;
 	

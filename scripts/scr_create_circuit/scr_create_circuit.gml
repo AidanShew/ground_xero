@@ -1,4 +1,4 @@
-function create_circuit() {
+function scr_create_circuit() {
 	var timer=circuit_spawn_timer--;
 	
 	//Set circuit_spawn_timer to 600
@@ -11,8 +11,10 @@ function create_circuit() {
 			((i==0&&timer>0) || (i==1&&timer<0)) ? false : true);
 		}
 	}
+	
+	// Speed is incremented to perfection, DO NOT TOUCH unless important
 	circuit_speed=clamp(
-	circuit_speed+0.03, 
+	circuit_speed+0.03,
 	10, 
-	(timer<0) ? 20 : 15);
+	(timer<0) ? 25 : 20);
 }

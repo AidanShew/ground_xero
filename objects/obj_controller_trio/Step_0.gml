@@ -1,6 +1,6 @@
 var target_x=(room_width/2);
 var target_y=350;
-var orbit_speed= 10;
+var orbit_speed= 9;
 move_timer--;
 
 if (!instance_exists(obj_enemy_soldier) && !instance_exists(obj_enemy_drone)) instance_destroy(self);

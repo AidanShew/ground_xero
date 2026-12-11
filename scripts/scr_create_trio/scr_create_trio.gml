@@ -1,4 +1,4 @@
-function create_trio(){
+function scr_create_trio(){
 	/*
 	---INSTRUCTIONS---
 	* Not recommended for the step function, however instance_exists for

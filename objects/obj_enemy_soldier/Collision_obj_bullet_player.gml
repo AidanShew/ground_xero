@@ -5,7 +5,11 @@ audio_play_sound(sound, 1, false);
 	
 	
 if (other.red == self.red) {
-	enemy_health -= other.damage;
+	if (move_type == MOVE.CIRCUIT_LEFT || move_type == MOVE.CIRCUIT_RIGHT) {
+		// Damage is perfection for Circuit move type, DO NOT TOUCH, unless important.
+		enemy_health -= (other.damage + 0.17);
+	}
+	else enemy_health -= other.damage;
 }
 
 if (enemy_health<=0) {

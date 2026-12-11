@@ -7,7 +7,6 @@ if (global.tre_phase==TRECLOPS_PHASE.FOUR) {
 }
 
 if (enemy_health<=0) {
-	global.enemies_off_screen++;
 	global.tre_phase=TRECLOPS_PHASE.FIVE;
 	instance_destroy(self);
 }

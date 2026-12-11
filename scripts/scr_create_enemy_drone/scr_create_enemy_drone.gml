@@ -59,7 +59,7 @@ function scr_create_enemy_drone(amount, move_type) {
 				enemy.path=[(room_width/2)-250, room_height/2];
 				enemy.orbit_angle=i*120;
 				enemy.speed=20;
-				enemy.homing_timer=20;
+				enemy.homing_timer=10;
 				enemy.is_thrown=false;
 				array_push(star_drones_left, enemy);
 			break;
@@ -70,7 +70,7 @@ function scr_create_enemy_drone(amount, move_type) {
 				enemy.path=[(room_width/2)+250, room_height/2];
 				enemy.orbit_angle=i*120;
 				enemy.speed=20;
-				enemy.homing_timer=20;
+				enemy.homing_timer=10;
 				enemy.is_thrown=false;
 				array_push(star_drones_right, enemy);
 			break;

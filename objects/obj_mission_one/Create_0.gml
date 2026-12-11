@@ -33,7 +33,7 @@ arrived_spiral_drones = [];
 cross_spawn_timer = 120;
 cross_polarity_timer = 30;
 
-//Required for create_circuit()
+//Required for scr_create_circuit()
 circuit_spawn_timer = 540;
 circuit_speed=10;
 

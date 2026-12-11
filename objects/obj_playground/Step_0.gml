@@ -5,6 +5,10 @@ if (!spawned) {
 
 	spawned=true;
 }
+
+//Circuit must be ran in step, circuit_speed and spawn timer must be in create
+//scr_create_circuit();
+
 //create_pack();
 //create_pack();
 //create_helix();
@@ -17,5 +21,5 @@ else cross_polarity_timer=pol_limit;
 show_debug_message("Cross Pol Timer: "+string(obj_playground.cross_polarity_timer));
 */
 
-//create_circuit();
+//scr_create_circuit();
 //swoop_create();

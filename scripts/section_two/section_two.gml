@@ -1,5 +1,5 @@
 function section_two(){
-	create_trio();
+	scr_create_trio();
 	
 	if (spawned&&global.enemies_off_screen >= 7) {
 		spawned=false;
