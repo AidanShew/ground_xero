@@ -1,1 +1,2 @@
-depth=-100000;
+depth = -100000000;
+hover = false;
