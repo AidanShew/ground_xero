@@ -10,7 +10,7 @@
   "overriddenProperties":[],
   "parent":{
     "name":"Spawners",
-    "path":"folders/Objects/Spawners.yy",
+    "path":"folders/Unused Assets/Unused Objects/Spawners.yy",
   },
   "parentObjectId":null,
   "persistent":false,

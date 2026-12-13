@@ -19,17 +19,16 @@ if (room != rm_menu ) {
 		}
 		instance_deactivate_all(true);
 		is_paused=true;
-		if(is_paused) {
-			instance_create_layer(352, 192, "Instances", obj_button_menu);
-			instance_create_layer(352, 960, "Instances", obj_button_quit);
+		if(is_paused && !instance_exists(obj_pop_up)) {
+			instance_create_layer(x,y,"Instances", obj_pop_up);
+			obj_pop_up.state = DISPLAY.TRANS;
+			obj_pop_up.next_state = DISPLAY.PAUSE;			
 		}
 	}
 	else {
-		instance_activate_all();
 		is_paused=false;
-		
-		instance_destroy(obj_button_menu);
-		instance_destroy(obj_button_quit);
+		obj_pop_up.state = DISPLAY.DESTROY;
+		instance_activate_all();
 		
 		all_objects=[]; // Resets array, else all previous paused objects would be redrawn on different screen.
 	}

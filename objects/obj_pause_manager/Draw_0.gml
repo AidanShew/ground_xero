@@ -7,6 +7,6 @@ if (is_paused) {
 		all_objects[i,8]/5);
 	}
 	
-	draw_sprite(spr_logo, 0, 896, 896);
+	//draw_sprite(spr_logo, 0, 896, 896);
 	
 }
