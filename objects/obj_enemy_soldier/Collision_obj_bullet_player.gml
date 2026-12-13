@@ -13,6 +13,7 @@ if (other.red == self.red) {
 }
 
 if (enemy_health<=0) {
+	obj_points.points += 50;
 	if (move_type==MOVE.REVOLVER_RIGHT) {
 		array_delete(obj_controller_revolver_right.revolver_soldiers, array_get_index(obj_controller_revolver_right.revolver_soldiers, id), 1);
 	}

@@ -1,6 +1,6 @@
 // If beginning cutscene already played, fade_out will be true
 if (fade_out) {
-	if (fade_alpha<=1) fade_alpha+=0.01;
+	if (fade_alpha<=1) fade_alpha+=0.05;
 	
 	// If fade_alpha is at least 1:
 	else {
@@ -10,7 +10,6 @@ if (fade_out) {
 			
 			// If line_alpha[line_index] is at least 1
 			if (line_alpha[line_index] >= 1) {
-				// If line_alpha 
 				line_alpha[line_index] = 1;
 				line_index++;
 			}

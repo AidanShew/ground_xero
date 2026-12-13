@@ -1,18 +1,3 @@
-
-// x1: room_width*0.25, y1: room_height*0.25
-// x2: room_width*0.75, y2: room_height*0.75
-/*
-for (var i = 0; i < array_length(buttons); i++) {
-	draw_set_alpha(1);
-	var curr = buttons[i];
-	draw_set_color(c_white);
-	draw_text((curr.x + curr.w)/2, (curr.y + curr.h)/2, curr.label);
-	draw_set_color(c_blue);
-	draw_rectangle(curr.x, curr.y, curr.w, (curr.y + button_pad), false);
-
-}
-*/
-
 draw_set_alpha(0.75);
 draw_set_color(c_black);
 draw_rectangle(x1, y1, x2, y2, false);
@@ -37,8 +22,17 @@ for (var i = 0; i < array_length(buttons); i++) {
 		draw_set_halign(fa_center);
 		draw_set_valign(fa_middle);
 		draw_set_font(ft_debug);
-
-		draw_text(curr.x, curr.y, curr.button_text);
+		
+		if (instance_exists(obj_button_controls) && curr.id == obj_button_controls.id) {
+			if (state == DISPLAY.HELP) draw_text(curr.x, curr.y, curr.button_text_alt);
+			else draw_text(curr.x, curr.y, curr.button_text);
+		}
+		
+		else if (instance_exists(obj_button_remap_fire) && curr.id == obj_button_remap_fire.id) {
+			if (curr.remap) draw_text(curr.x, curr.y, curr.button_text_alt);
+			else draw_text(curr.x, curr.y, curr.button_text);
+		}
+		else draw_text(curr.x, curr.y, curr.button_text);
 	}
 	
 }

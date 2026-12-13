@@ -11,3 +11,7 @@ if (!instance_exists(obj_pause_manager)) { instance_create_layer(0,0,"Instances"
 if (!instance_exists(obj_ratio)) { instance_create_layer(0,0,"Instances", obj_ratio); }
 
 if (!instance_exists(obj_controls)) { instance_create_layer(0,0,"Instances", obj_controls); }
+
+if (!instance_exists(obj_player_controls)) { instance_create_layer(0,0,"Instances", obj_player_controls); }
+
+if (!instance_exists(obj_points)) { instance_create_layer(0,0,"Instances", obj_points); }

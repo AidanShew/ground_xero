@@ -20,6 +20,7 @@ if (room != rm_menu ) {
 		instance_deactivate_all(true);
 		is_paused=true;
 		if(is_paused && !instance_exists(obj_pop_up)) {
+			instance_activate_object(obj_player_controls);
 			instance_create_layer(x,y,"Instances", obj_pop_up);
 			obj_pop_up.state = DISPLAY.TRANS;
 			obj_pop_up.next_state = DISPLAY.PAUSE;			

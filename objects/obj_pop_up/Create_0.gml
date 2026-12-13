@@ -11,11 +11,11 @@ enum DISPLAY {
 	HELP,
 	DEATH,
 	PAUSE,
+	OPTIONS,
+	GUILTS,
 	DESTROY,
 	TRANS
 }
-
-pu_speed = 15;
 
 buttons = [];
 

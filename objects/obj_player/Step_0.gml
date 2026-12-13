@@ -15,12 +15,17 @@
 
 // +--------------MOVEMENT--------------+
 
-var ctrl_left = keyboard_check(ord("A"));
-var ctrl_right = keyboard_check(ord("D"));
-var ctrl_up = keyboard_check(ord("W"));
-var ctrl_down = keyboard_check(ord("S"));
-var ctrl_fire = keyboard_check(ord("I"));
-var ctrl_switch = keyboard_check_released(ord("J"));
+var ctrl_left = obj_player_controls.ctrl_left;
+var ctrl_right = obj_player_controls.ctrl_right;
+var ctrl_up = obj_player_controls.ctrl_up;
+var ctrl_down = obj_player_controls.ctrl_down;
+if (!obj_player_controls.fireismouse) {
+	var ctrl_fire = keyboard_check(obj_player_controls.ctrl_fire);
+}
+else var ctrl_fire = mouse_check_button(obj_player_controls.ctrl_fire);
+	
+	
+var ctrl_switch = obj_player_controls.ctrl_switch;
 
 //If negative, player is moving left
 move_x = ctrl_right - ctrl_left;
