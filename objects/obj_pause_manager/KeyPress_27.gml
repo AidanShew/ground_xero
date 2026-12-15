@@ -21,6 +21,7 @@ if (room != rm_menu ) {
 		is_paused=true;
 		if(is_paused && !instance_exists(obj_pop_up)) {
 			instance_activate_object(obj_player_controls);
+			instance_activate_object(obj_file);
 			instance_create_layer(x,y,"Instances", obj_pop_up);
 			obj_pop_up.state = DISPLAY.TRANS;
 			obj_pop_up.next_state = DISPLAY.PAUSE;			
@@ -28,6 +29,7 @@ if (room != rm_menu ) {
 	}
 	else {
 		is_paused=false;
+		if (instance_exists(obj_controls)) instance_destroy(obj_controls);
 		obj_pop_up.state = DISPLAY.DESTROY;
 		instance_activate_all();
 		

@@ -9,8 +9,8 @@
   "name":"obj_exo_fire_manager",
   "overriddenProperties":[],
   "parent":{
-    "name":"Background Processes",
-    "path":"folders/Objects/Background Processes.yy",
+    "name":"Other Objects",
+    "path":"folders/Unused Assets/Unused Objects/Other Objects.yy",
   },
   "parentObjectId":null,
   "persistent":false,

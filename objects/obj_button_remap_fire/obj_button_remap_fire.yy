@@ -12,8 +12,8 @@
     {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_static_buton","path":"objects/obj_static_buton/obj_static_buton.yy",},"propertyId":{"name":"button_text","path":"objects/obj_static_buton/obj_static_buton.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"REMAP FIRE",},
   ],
   "parent":{
-    "name":"Menu Buttons",
-    "path":"folders/Objects/Menu Buttons.yy",
+    "name":"Remap Buttons",
+    "path":"folders/Objects/Menu Buttons/Remap Buttons.yy",
   },
   "parentObjectId":{
     "name":"obj_static_buton",
