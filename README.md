@@ -66,11 +66,18 @@ Firefight was previously available however it has been hidden from the main menu
 ###### General
 - 'Esc': Pause the game
 
+#### Player Profile
+- Upon starting the game, a file called `player_profile.json` will be created.
+    - This file will store your high score and control scheme when you exit and reopen the game.
+    - You can delete your player profile by going to **OPTIONS** > **DELETE PLAYER PROFILE AND QUIT**.
+
 #### Main Menu
 - ***Campaign*** is the main mode of the game.
 - ***Playground*** is the debugging room where new mechanics are tested and designed. This will not be featured in the final release.
 - ***Book of Guilts*** will be FFEGX's new achievement system. Collect verses from a fictional addition to the Christian Holy Bible, "The Book of Guilts", by completeing certain milestones to learn more about this broken world.
-- ***Controls*** will display your current control scheme and will display options to rebind fire or polarity switching to better suit your playstyle.
+- ***Options***: 
+    - Displays your current control scheme/options to rebind Fire or Polarity Switching to better suit your playstyle.
+    - Provides the option to delete player profile and exit the game.
 
 #### Exiting the Game
 "Exit to Desktop" button will close the game and return to GameMaker.

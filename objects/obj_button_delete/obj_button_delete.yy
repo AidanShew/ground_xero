@@ -1,13 +1,13 @@
 {
   "$GMObject":"",
-  "%Name":"obj_button_career",
+  "%Name":"obj_button_delete",
   "eventList":[
     {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":4,"eventType":6,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
   ],
   "managed":true,
-  "name":"obj_button_career",
+  "name":"obj_button_delete",
   "overriddenProperties":[
-    {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_static_buton","path":"objects/obj_static_buton/obj_static_buton.yy",},"propertyId":{"name":"button_text","path":"objects/obj_static_buton/obj_static_buton.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"CAREER",},
+    {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_static_buton","path":"objects/obj_static_buton/obj_static_buton.yy",},"propertyId":{"name":"button_text","path":"objects/obj_static_buton/obj_static_buton.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"DELETE PLAYER PROFILE AND QUIT",},
   ],
   "parent":{
     "name":"Menu Buttons",
@@ -34,10 +34,10 @@
   "resourceType":"GMObject",
   "resourceVersion":"2.0",
   "solid":false,
-  "spriteId":{
+  "spriteId":null,
+  "spriteMaskId":{
     "name":"spr_button",
     "path":"sprites/spr_button/spr_button.yy",
   },
-  "spriteMaskId":null,
   "visible":true,
 }

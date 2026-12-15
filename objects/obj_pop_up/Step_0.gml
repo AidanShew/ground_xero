@@ -75,11 +75,15 @@ switch (state) {
 			array_push(buttons, obj_button_remap_switch);
 		}
 		
+		if (!instance_exists(obj_button_delete)) {
+			instance_create_layer(room_width/2, (y1_target) + ((button_pad)*5), "Instances", obj_button_delete);
+			array_push(buttons, obj_button_delete);
+		}
+		
 		if (!instance_exists(obj_button_controls)) {
-			instance_create_layer(room_width/2, (y1_target) + ((button_pad)*5), "Instances", obj_button_controls);
+			instance_create_layer(room_width/2, (y1_target) + ((button_pad)*7), "Instances", obj_button_controls);
 			array_push(buttons, obj_button_controls);
 		}
-			
 	break;
 	
 	
