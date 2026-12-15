@@ -13,6 +13,7 @@ if (remap) {
 			file_text_close(player_file);
 		
 			show_debug_message("FILE SAVE: Player Controls Saved.");
+			remap = false;
 			return;
 		}
 		else show_debug_message("Aborted");
@@ -37,4 +38,3 @@ if (remap) {
 		return;
 	}
 }
-show_debug_message("OBJ FILE?: "+string(instance_exists(obj_file)));

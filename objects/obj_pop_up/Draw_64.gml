@@ -28,9 +28,21 @@ for (var i = 0; i < array_length(buttons); i++) {
 			else draw_text(curr.x, curr.y, curr.button_text);
 		}
 		
+		// For remapping buttons, they have alt text that appears after they're clicked.
+		// For this to work as intended, if statement checks if conditions for alt text are active.
 		else if (instance_exists(obj_button_remap_fire) && curr.id == obj_button_remap_fire.id) {
+			// Converts fire control binding to string appropriately depending on if it's a mouse or key binding.
+			var fire_key = obj_file.player_data.fireismouse ? string(obj_file.player_data.ctrl_fire) : string_upper(chr(obj_file.player_data.ctrl_fire));
+			
 			if (curr.remap) draw_text(curr.x, curr.y, curr.button_text_alt);
-			else draw_text(curr.x, curr.y, curr.button_text);
+			else draw_text(curr.x, curr.y, "FIRE: "+ fire_key);
+		}
+		else if (instance_exists(obj_button_remap_switch) && curr.id == obj_button_remap_switch.id) {
+			// Converts switch control binding to string appropriately depending on if it's a mouse or key binding.
+			var switch_key = obj_file.player_data.switchismouse ? string(obj_file.player_data.ctrl_switch) : string_upper(chr(obj_file.player_data.ctrl_switch));
+			
+			if (curr.remap) draw_text(curr.x, curr.y, curr.button_text_alt);
+			else draw_text(curr.x, curr.y, "SWITCH: "+ switch_key);
 		}
 		else draw_text(curr.x, curr.y, curr.button_text);
 	}

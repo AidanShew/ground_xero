@@ -9,9 +9,9 @@ to_load = [
 	spr_bg_cloud_move_down,
 	spr_bg_cloud_move_down_fg,
 	spr_bg_water_full,
-	spr_bg_water_to_sky,
-	spr_bg_moon
+	spr_bg_water_to_sky
 ]
+
 done_loading = false;
 loaded = 0;
 

@@ -11,13 +11,11 @@ if (visible) {
 	draw_set_font(ft_menu);
 	draw_set_halign(fa_left);
 	draw_set_valign(fa_top);
-	draw_text(160, 300, "Move");
+	
+	draw_text(160, 300, "MOVE");
 
 	draw_text_ext_transformed(160, 330, move_control_string, 50, 700, 0.5, 0.5, 0);
 	
-	draw_text(160, 400, "Fire");
-	draw_text_ext_transformed(160, 430, attack_control_string, 50, 700, 0.5, 0.5, 0);
-	
-	draw_text(160, 500, "Objective");
+	draw_text(160, 500, "OBJECTIVE");
 	draw_text_ext_transformed(160, 530, objective_string, 50, 700, 0.5, 0.5, 0);
 }

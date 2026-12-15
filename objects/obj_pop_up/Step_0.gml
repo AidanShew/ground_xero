@@ -36,12 +36,16 @@ switch (state) {
 			instance_create_layer(room_width/2, (y1_target) + (button_pad*3), "Instances", obj_button_playground);
 			array_push(buttons, obj_button_playground);
 		}
+		if (!instance_exists(obj_button_guilts)) {
+			instance_create_layer(room_width/2, (y1_target) + ((button_pad*5)), "Instances", obj_button_guilts);
+			array_push(buttons, obj_button_guilts);
+		}
 		if (!instance_exists(obj_button_controls)) {
-			instance_create_layer(room_width/2, (y1_target) + ((button_pad*5)), "Instances", obj_button_controls);
+			instance_create_layer(room_width/2, (y1_target) + ((button_pad*7)), "Instances", obj_button_controls);
 			array_push(buttons, obj_button_controls);
 		}
 		if (!instance_exists(obj_button_quit)) {
-			instance_create_layer(room_width/2, (y1_target) + (button_pad*7), "Instances", obj_button_quit);
+			instance_create_layer(room_width/2, (y1_target) + (button_pad*9), "Instances", obj_button_quit);
 			array_push(buttons, obj_button_quit);
 		}
 		
