@@ -1,6 +1,6 @@
 {
   "$GMSound":"v2",
-  "%Name":"snd_menu_select_old",
+  "%Name":"snd_menu_back",
   "audioGroupId":{
     "name":"audiogroup_default",
     "path":"audiogroups/audiogroup_default",
@@ -10,9 +10,9 @@
   "compression":0,
   "compressionQuality":4,
   "conversionMode":0,
-  "duration":1.2277551,
+  "duration":0.33668935,
   "exportDir":"",
-  "name":"snd_menu_select_old",
+  "name":"snd_menu_back",
   "parent":{
     "name":"Menu",
     "path":"folders/Sounds/Menu.yy",
@@ -21,6 +21,6 @@
   "resourceType":"GMSound",
   "resourceVersion":"2.0",
   "sampleRate":44100,
-  "soundFile":"snd_menu_select_old.mp3",
-  "volume":0.39,
+  "soundFile":"snd_menu_back.wav",
+  "volume":1.0,
 }

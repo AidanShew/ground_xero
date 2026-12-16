@@ -1,15 +1,11 @@
 {
   "$GMObject":"",
   "%Name":"obj_button_guilts",
-  "eventList":[
-    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":4,"eventType":6,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
-    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":0,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
-    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":1,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
-  ],
+  "eventList":[],
   "managed":true,
   "name":"obj_button_guilts",
   "overriddenProperties":[
-    {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_static_buton","path":"objects/obj_static_buton/obj_static_buton.yy",},"propertyId":{"name":"button_text","path":"objects/obj_static_buton/obj_static_buton.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"BOOK OF  GUILTS (COMING SOON)\r\nBOOK OF  GUILTS (COMING SOON)",},
+    {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_static_buton","path":"objects/obj_static_buton/obj_static_buton.yy",},"propertyId":{"name":"button_text","path":"objects/obj_static_buton/obj_static_buton.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"GUILTS",},
   ],
   "parent":{
     "name":"Menu Buttons",
@@ -32,9 +28,7 @@
   "physicsShape":1,
   "physicsShapePoints":[],
   "physicsStartAwake":true,
-  "properties":[
-    {"$GMObjectProperty":"v2","%Name":"button_text_alt","filters":[],"listItems":[],"multiselect":false,"name":"button_text_alt","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"BACK","varType":2,},
-  ],
+  "properties":[],
   "resourceType":"GMObject",
   "resourceVersion":"2.0",
   "solid":false,
