@@ -7,6 +7,16 @@ draw_rectangle(x1, y1, x2, y2, true);
 draw_rectangle_colour(x1, y1, x2, y2, c_black, c_black, c_black, c_black, false);
 draw_rectangle_colour(x1, y1, x2, y2, c_white, c_white, c_white, c_white, true);
 
+if (state == DISPLAY.CAREER) {
+	draw_set_alpha(1);
+	draw_set_halign(fa_center);
+	draw_set_valign(fa_middle);
+	draw_set_font(ft_debug);
+	
+	draw_text(room_width/2, (room_height*0.65) + ((button_pad)), "HIGH SCORE: "+string(obj_file.player_data.high_score));
+	
+}
+
 //Button Text
 for (var i = 0; i < array_length(buttons); i++) {
 	var curr = buttons[i];
@@ -23,13 +33,67 @@ for (var i = 0; i < array_length(buttons); i++) {
 		draw_set_valign(fa_middle);
 		draw_set_font(ft_debug);
 		
+		// Controls Button
 		if (instance_exists(obj_button_controls) && curr.id == obj_button_controls.id) {
 			if (state == DISPLAY.HELP) draw_text(curr.x, curr.y, curr.button_text_alt);
 			else draw_text(curr.x, curr.y, curr.button_text);
 		}
 		
+		// Career Button
+		else if (instance_exists(obj_button_career) && curr.id == obj_button_career.id) {
+			if (state == DISPLAY.CAREER) draw_text(curr.x, curr.y, curr.button_text_alt);
+			else draw_text(curr.x, curr.y, curr.button_text);
+		}
+		
+		
+		
 		// For remapping buttons, they have alt text that appears after they're clicked.
 		// For this to work as intended, if statement checks if conditions for alt text are active.
+		else if (instance_exists(obj_button_remap_up) && curr.id == obj_button_remap_up.id) {
+			// Converts fire control binding to string appropriately depending on if it's a mouse or key binding.
+			var up_key = obj_file.player_data.upismouse ? string(obj_file.player_data.ctrl_up) : string_upper(chr(obj_file.player_data.ctrl_up));
+			
+			if (curr.remap) draw_text(curr.x, curr.y, curr.button_text_alt);
+			else draw_text(curr.x, curr.y, "UP: "+ up_key);
+		}
+		
+		
+		
+		
+		else if (instance_exists(obj_button_remap_down) && curr.id == obj_button_remap_down.id) {
+			// Converts fire control binding to string appropriately depending on if it's a mouse or key binding.
+			var down_key = obj_file.player_data.downismouse ? string(obj_file.player_data.ctrl_down) : string_upper(chr(obj_file.player_data.ctrl_down));
+			
+			if (curr.remap) draw_text(curr.x, curr.y, curr.button_text_alt);
+			else draw_text(curr.x, curr.y, "DOWN: "+ down_key);
+		}
+		
+		
+		
+		
+		else if (instance_exists(obj_button_remap_left) && curr.id == obj_button_remap_left.id) {
+			// Converts fire control binding to string appropriately depending on if it's a mouse or key binding.
+			var left_key = obj_file.player_data.leftismouse ? string(obj_file.player_data.ctrl_left) : string_upper(chr(obj_file.player_data.ctrl_left));
+			
+			if (curr.remap) draw_text(curr.x, curr.y, curr.button_text_alt);
+			else draw_text(curr.x, curr.y, "LEFT: "+ left_key);
+		}
+		
+		
+		
+		
+		else if (instance_exists(obj_button_remap_right) && curr.id == obj_button_remap_right.id) {
+			// Converts fire control binding to string appropriately depending on if it's a mouse or key binding.
+			var right_key = obj_file.player_data.rightismouse ? string(obj_file.player_data.ctrl_right) : string_upper(chr(obj_file.player_data.ctrl_right));
+			
+			if (curr.remap) draw_text(curr.x, curr.y, curr.button_text_alt);
+			else draw_text(curr.x, curr.y, "RIGHT: "+ right_key);
+		}
+		
+		
+		
+		
+		
 		else if (instance_exists(obj_button_remap_fire) && curr.id == obj_button_remap_fire.id) {
 			// Converts fire control binding to string appropriately depending on if it's a mouse or key binding.
 			var fire_key = obj_file.player_data.fireismouse ? string(obj_file.player_data.ctrl_fire) : string_upper(chr(obj_file.player_data.ctrl_fire));
@@ -37,6 +101,11 @@ for (var i = 0; i < array_length(buttons); i++) {
 			if (curr.remap) draw_text(curr.x, curr.y, curr.button_text_alt);
 			else draw_text(curr.x, curr.y, "FIRE: "+ fire_key);
 		}
+		
+		
+		
+		
+		
 		else if (instance_exists(obj_button_remap_switch) && curr.id == obj_button_remap_switch.id) {
 			// Converts switch control binding to string appropriately depending on if it's a mouse or key binding.
 			var switch_key = obj_file.player_data.switchismouse ? string(obj_file.player_data.ctrl_switch) : string_upper(chr(obj_file.player_data.ctrl_switch));
@@ -44,6 +113,7 @@ for (var i = 0; i < array_length(buttons); i++) {
 			if (curr.remap) draw_text(curr.x, curr.y, curr.button_text_alt);
 			else draw_text(curr.x, curr.y, "SWITCH: "+ switch_key);
 		}
+		
 		else draw_text(curr.x, curr.y, curr.button_text);
 	}
 	

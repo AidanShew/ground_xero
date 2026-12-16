@@ -19,10 +19,20 @@ else {
 	
 	player_data = {
 		high_score: 0,
+		
 		fireismouse: false,
 		switchismouse: false,
+		upismouse: false,
+		downismouse: false,
+		leftismouse: false,
+		rightismouse: false,
+		
 		ctrl_fire: ord("I"),
-		ctrl_switch: ord("J")
+		ctrl_switch: ord("J"),
+		ctrl_up: ord("W"),
+		ctrl_down: ord("S"),
+		ctrl_left: ord("A"),
+		ctrl_right: ord("D")
 	}
 	
 	var struct_json = json_stringify(player_data);

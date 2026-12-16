@@ -15,22 +15,23 @@
 
 // +--------------MOVEMENT--------------+
 
-var ctrl_left = obj_player_controls.ctrl_left;
-var ctrl_right = obj_player_controls.ctrl_right;
-var ctrl_up = obj_player_controls.ctrl_up;
-var ctrl_down = obj_player_controls.ctrl_down;
+if (!obj_player_controls.leftismouse) ctrl_left = keyboard_check(obj_player_controls.ctrl_left);
+else ctrl_left = mouse_check_button(obj_player_controls.ctrl_left);
 
-if (!obj_player_controls.fireismouse) {
-	var ctrl_fire = keyboard_check(obj_player_controls.ctrl_fire);
-}
-else var ctrl_fire = mouse_check_button(obj_player_controls.ctrl_fire);
+if (!obj_player_controls.rightismouse) ctrl_right = keyboard_check(obj_player_controls.ctrl_right);
+else ctrl_right = mouse_check_button(obj_player_controls.ctrl_right);
+
+if (!obj_player_controls.downismouse) ctrl_down = keyboard_check(obj_player_controls.ctrl_down);
+else ctrl_down = mouse_check_button(obj_player_controls.ctrl_down);
+
+if (!obj_player_controls.upismouse)	ctrl_up = keyboard_check(obj_player_controls.ctrl_up);
+else ctrl_up = mouse_check_button(obj_player_controls.ctrl_up);
+
+if (!obj_player_controls.fireismouse) ctrl_fire = keyboard_check(obj_player_controls.ctrl_fire);
+else ctrl_fire = mouse_check_button(obj_player_controls.ctrl_fire);
 	
-if (!obj_player_controls.switchismouse) {
-	ctrl_switch = keyboard_check_released(obj_player_controls.ctrl_switch);
-}
-else {
-	ctrl_switch = mouse_check_button_released(obj_player_controls.ctrl_switch);
-}
+if (!obj_player_controls.switchismouse) ctrl_switch = keyboard_check_released(obj_player_controls.ctrl_switch);
+else ctrl_switch = mouse_check_button_released(obj_player_controls.ctrl_switch);
 
 //If negative, player is moving left
 move_x = ctrl_right - ctrl_left;

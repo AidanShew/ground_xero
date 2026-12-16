@@ -12,10 +12,6 @@ if (visible) {
 	draw_set_halign(fa_left);
 	draw_set_valign(fa_top);
 	
-	draw_text(160, 300, "MOVE");
-
-	draw_text_ext_transformed(160, 330, move_control_string, 50, 700, 0.5, 0.5, 0);
-	
-	draw_text(160, 500, "OBJECTIVE");
-	draw_text_ext_transformed(160, 530, objective_string, 50, 700, 0.5, 0.5, 0);
+	draw_text(160, 300, "OBJECTIVE");
+	draw_text_ext_transformed(160, 350, objective_string, 50, 700, 0.5, 0.5, 0);
 }

@@ -1,0 +1,47 @@
+{
+  "$GMObject":"",
+  "%Name":"obj_button_remap_right",
+  "eventList":[
+    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":0,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
+    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":3,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
+    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":7,"eventType":6,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
+  ],
+  "managed":true,
+  "name":"obj_button_remap_right",
+  "overriddenProperties":[
+    {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_static_buton","path":"objects/obj_static_buton/obj_static_buton.yy",},"propertyId":{"name":"button_text","path":"objects/obj_static_buton/obj_static_buton.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"REMAP UP",},
+  ],
+  "parent":{
+    "name":"Remap Buttons",
+    "path":"folders/Objects/Menu Buttons/Remap Buttons.yy",
+  },
+  "parentObjectId":{
+    "name":"obj_static_buton",
+    "path":"objects/obj_static_buton/obj_static_buton.yy",
+  },
+  "persistent":false,
+  "physicsAngularDamping":0.1,
+  "physicsDensity":0.5,
+  "physicsFriction":0.2,
+  "physicsGroup":1,
+  "physicsKinematic":false,
+  "physicsLinearDamping":0.1,
+  "physicsObject":false,
+  "physicsRestitution":0.1,
+  "physicsSensor":false,
+  "physicsShape":1,
+  "physicsShapePoints":[],
+  "physicsStartAwake":true,
+  "properties":[
+    {"$GMObjectProperty":"v2","%Name":"button_text_alt","filters":[],"listItems":[],"multiselect":false,"name":"button_text_alt","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"WAITING INPUT","varType":2,},
+  ],
+  "resourceType":"GMObject",
+  "resourceVersion":"2.0",
+  "solid":false,
+  "spriteId":null,
+  "spriteMaskId":{
+    "name":"spr_button",
+    "path":"sprites/spr_button/spr_button.yy",
+  },
+  "visible":false,
+}
