@@ -1,2 +1,4 @@
-//show_debug_message("Points: "+string(points));
-//show_debug_message("High Score: "+string(high_score));
+if (combo >= 3) {
+	combo = 0;
+	chain += 1;
+}

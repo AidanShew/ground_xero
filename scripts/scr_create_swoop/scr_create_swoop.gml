@@ -1,4 +1,4 @@
-function create_swoop(){
+function spr_create_swoop(left_red){
 	/*
 	---INSTRUCTIONS---
 	*If swoop_spawn_timer doesn't exist, create it and set it to 90.
@@ -17,12 +17,12 @@ function create_swoop(){
 		
 	var timer = swoop_spawn_timer;
 	if (timer>0) {
-		if (timer==80||timer==60||timer==40||timer==20||timer==0) {
-			scr_create_enemy_soldier(1, MOVE.SWOOP_LEFT);
+		if (timer%20 == 0) {
+			scr_create_enemy_soldier(1, MOVE.SWOOP_LEFT, left_red);
 		}
 	
-		if (timer==90||timer==70||timer==50||timer==30||timer==10) {
-			scr_create_enemy_soldier(1, MOVE.SWOOP_RIGHT);
+		if (timer%20 == 10) {
+			scr_create_enemy_soldier(1, MOVE.SWOOP_RIGHT, !left_red);
 		}
 	}
 	swoop_spawn_timer--;

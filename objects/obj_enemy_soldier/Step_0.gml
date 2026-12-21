@@ -57,11 +57,6 @@ switch (move_type) {
 	scr_move_helix();
 	break;
 	
-	case MOVE.TARGET:
-	move_timer--;
-	move_target(target_x, target_y,	esc_x, esc_y, move_timer);
-	break;
-	
 	case MOVE.PACK_RIGHT:
 	fire=y<=(room_height*.75);
 	scr_move_pack_right();

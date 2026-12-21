@@ -11,7 +11,7 @@ if (!spawned) {
 
 //create_pack();
 //create_pack();
-//create_helix();
+//scr_create_helix();
 /*
 create_cross();
 var pol_limit=30;

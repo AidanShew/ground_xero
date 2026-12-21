@@ -1,4 +1,4 @@
-function create_helix(){
+function scr_create_helix(){
 	/*
 	---INSTRUCTIONS---
 	*If helix_spawn_timer doesn't exist, create it and set it to an even
@@ -10,12 +10,12 @@ function create_helix(){
 	
 	var timer = helix_spawn_timer;
 	
-	if (timer>=0) {
-		if (timer%20==0) {
-			scr_create_enemy_soldier(1, MOVE.HELIX_RIGHT);
+	if (timer >= 0) {
+		if (timer%20 == 0) {
+			scr_create_enemy_soldier(1, MOVE.HELIX_RIGHT, true);
 		}
-		if (timer%20==10) {
-			scr_create_enemy_soldier(1, MOVE.HELIX_LEFT);
+		if (timer%20 == 10) {
+			scr_create_enemy_soldier(1, MOVE.HELIX_LEFT, true);
 		}
 	}
 }

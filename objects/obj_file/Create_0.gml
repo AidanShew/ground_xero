@@ -19,6 +19,7 @@ else {
 	
 	player_data = {
 		high_score: 0,
+		chain: 0,
 		
 		fireismouse: false,
 		switchismouse: false,

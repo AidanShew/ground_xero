@@ -1,4 +1,5 @@
 event_inherited();
+red = false;
 move_speed=20;
 
 firing = false;

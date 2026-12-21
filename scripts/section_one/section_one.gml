@@ -1,5 +1,5 @@
 function section_one() {
-	create_swoop()
+	spr_create_swoop()
 	
 	if (global.enemies_off_screen >= 10) {
 		global.enemies_off_screen=0;

@@ -14,6 +14,7 @@ if (state == DISPLAY.CAREER) {
 	draw_set_font(ft_debug);
 	
 	draw_text(room_width/2, (room_height*0.65) + ((button_pad)), "HIGH SCORE: "+string(obj_file.player_data.high_score));
+	draw_text(room_width/2, (room_height*0.65) + ((button_pad)*3), "BEST CHAIN: "+string(obj_file.player_data.chain));
 	
 }
 

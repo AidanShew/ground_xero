@@ -19,11 +19,11 @@ spawn_timer3=240;
 tracer_section_spawn_timer=2000; //Spawn Timer for Tracer Section
 
 //Spawn Timers
-swoop_spawn_timer = 90; //Required For create_swoop()
+swoop_spawn_timer = 90; //Required For spr_create_swoop()
 
 trio_spawned = false //Indicates that trio has started once.
 
-helix_spawn_timer = 90; //Required For create_helix()
+helix_spawn_timer = 90; //Required For scr_create_helix()
 
 // Required for scr_create_single_spiral();
 spiral_spawn_timer = 30;

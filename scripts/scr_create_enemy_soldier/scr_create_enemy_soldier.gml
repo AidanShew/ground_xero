@@ -1,4 +1,4 @@
-function scr_create_enemy_soldier(amount, move_type, attack_type=noone, red=noone, target_x=noone, target_y=noone, esc_x=noone, esc_y=noone, start_x=noone, start_y=noone, move_timer=noone, left=noone){
+function scr_create_enemy_soldier(amount, move_type, red=noone){
 	for (var i=0; i<amount; i++) {
 		var enemy=instance_create_layer(0,0,"Instances", obj_enemy_soldier);
 		switch (move_type) {
@@ -19,6 +19,7 @@ function scr_create_enemy_soldier(amount, move_type, attack_type=noone, red=noon
 				
 			break;
 			
+			case (MOVE.SWOOP_LEFT):
 			case (MOVE.SWOOP_RIGHT):
 				with (enemy) {
 					
@@ -29,56 +30,29 @@ function scr_create_enemy_soldier(amount, move_type, attack_type=noone, red=noon
 					image_angle=enemy.direction;
 					self.move_type=move_type;
 					enemy_health = 10;
-					self.red = true;
+					self.red = red;
 					
 				}
 			break;
 			
-			case (MOVE.SWOOP_LEFT): with (enemy) {
-					
+			case (MOVE.HELIX_LEFT): 
+			case (MOVE.HELIX_RIGHT): 
+				with (enemy) {
 					speed = 25;
-					y=-50;
-					x=(room_width/2);
-					direction=270;
-					image_angle=enemy.direction;
-					self.move_type=move_type;
-					enemy_health = 10;
-					self.red = false;
-					
-				}
-			break;
-			
-			case (MOVE.HELIX_LEFT): with (enemy) {
-					
-					speed = 25;
-					y=-50;
-					image_angle=270;
-					x=(room_width/2);
-					direction=270;
-					self.move_type=move_type;
-					self.red=true;
-					speed=15;
-					enemy_health = 10;
-					
-				}
-			break;
-			
-			case (MOVE.HELIX_RIGHT): with (enemy) {
-					
-					speed = 25;
-					y=-50;
-					image_angle=270;
-					x=(room_width/2);
-					direction=270;
-					self.move_type=move_type;
-					speed=15;
-					enemy_health = 10;
-					
+					y = -50;
+					image_angle = 270;
+					x = (room_width/2);
+					direction = 270;
+					self.move_type = move_type;
+					self.red = move_type == MOVE.HELIX_LEFT ? red : !red;
+					speed = 15;
+					self.enemy_health = 10;
 				}
 			break;
 			
 			case (MOVE.CROSS_LEFT):
-			case (MOVE.CROSS_RIGHT): with (enemy) {
+			case (MOVE.CROSS_RIGHT): 
+				with (enemy) {
 					
 					y=move_type==MOVE.CROSS_LEFT ? -50 : -100;
 					x=(room_width/2);
@@ -156,24 +130,12 @@ function scr_create_enemy_soldier(amount, move_type, attack_type=noone, red=noon
 			enemy.red=red;
 			break;
 			
-			case (MOVE.TARGET):
-			enemy.x=start_x;
-			enemy.y=start_y;
-			enemy.attack_type=attack_type;
-			enemy.move_type=move_type;
-			enemy.path=[[target_x, target_y]];
-			enemy.move_timer=move_timer;
-			enemy.esc_x=esc_x;
-			enemy.esc_y=esc_y;
-			enemy.red=red;
-			break;
-			
 			case (MOVE.PACK_LEFT):
 			enemy.red=red;
 			enemy.direction=270;
-			enemy.speed = pack_iteration>=2 ? 15 : 10;
+			enemy.speed = pack_iteration>=2 ? 15 : 13;
 			enemy.move_type=move_type;
-			enemy.attack_type=attack_type;
+			enemy.attack_type=ATTACK.AIMED;
 			enemy.enemy_health = 20;
 			enemy.y= i==0 ? -50 : -150;
 			
@@ -186,8 +148,8 @@ function scr_create_enemy_soldier(amount, move_type, attack_type=noone, red=noon
 			enemy.red=red;
 			enemy.direction=270;
 			enemy.speed = pack_iteration>=2 ? 15 : 10;
-			enemy.attack_type=attack_type;
-			enemy.move_type=MOVE.PACK_RIGHT;
+			enemy.attack_type=ATTACK.AIMED;
+			enemy.move_type=move_type;
 			enemy.enemy_health = 20;
 			enemy.y= i==0 ? -50 : -150;
 			

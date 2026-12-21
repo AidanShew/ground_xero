@@ -34,8 +34,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"spr_treclops_red_bullet_temp_1",
-    "path":"sprites/spr_treclops_red_bullet_temp_1/spr_treclops_red_bullet_temp_1.yy",
+    "name":"spr_bullet_collect_red",
+    "path":"sprites/spr_bullet_collect_red/spr_bullet_collect_red.yy",
   },
   "spriteMaskId":null,
   "visible":true,
