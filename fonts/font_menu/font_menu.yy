@@ -1,6 +1,6 @@
 {
   "$GMFont":"",
-  "%Name":"ft_menu",
+  "%Name":"font_menu",
   "AntiAlias":0,
   "applyKerning":0,
   "ascender":23,
@@ -116,7 +116,7 @@
   "last":0,
   "lineHeight":29,
   "maintainGms1Font":false,
-  "name":"ft_menu",
+  "name":"font_menu",
   "parent":{
     "name":"Fonts",
     "path":"folders/Fonts.yy",
@@ -126,7 +126,7 @@
     {"lower":32,"upper":127,},
     {"lower":9647,"upper":9647,},
   ],
-  "regenerateBitmap":true,
+  "regenerateBitmap":false,
   "resourceType":"GMFont",
   "resourceVersion":"2.0",
   "sampleText":"abcdef ABCDEF\n0123456789 .,<>\"'&!?\nthe quick brown fox jumps over the lazy dog\nTHE QUICK BROWN FOX JUMPS OVER THE LAZY DOG\nDefault character: ▯ (9647)",

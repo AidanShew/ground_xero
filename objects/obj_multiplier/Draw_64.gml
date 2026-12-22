@@ -19,7 +19,7 @@ draw_rectangle(
 
 draw_set_alpha(1);
 
-draw_set_font(ft_multiplier);
+draw_set_font(font_multiplier);
 draw_set_halign(fa_right);
 draw_set_valign(fa_right);
 

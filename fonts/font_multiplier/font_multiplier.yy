@@ -1,6 +1,6 @@
 {
   "$GMFont":"",
-  "%Name":"ft_multiplier",
+  "%Name":"font_multiplier",
   "AntiAlias":1,
   "applyKerning":0,
   "ascender":62,
@@ -247,7 +247,7 @@
   "last":0,
   "lineHeight":77,
   "maintainGms1Font":false,
-  "name":"ft_multiplier",
+  "name":"font_multiplier",
   "parent":{
     "name":"Fonts",
     "path":"folders/Fonts.yy",

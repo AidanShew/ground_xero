@@ -11,7 +11,7 @@ if (fade_alpha>=1) {
 		
 		draw_set_halign(fa_middle);
 		draw_set_valign(fa_middle);
-		draw_set_font(ft_clean);
+		draw_set_font(font_clean);
 		draw_set_color(make_color_rgb(255, 255, 255));
 		
 		draw_set_alpha(line_alpha[i]);
@@ -25,7 +25,7 @@ if (fade_alpha>=1) {
 			draw_text(room_width/2, room_height - 300, text_lines[array_length(text_lines)-1]);
 		}
 		
-		draw_set_font(ft_debug);
+		draw_set_font(font_debug);
 		draw_text(room_width/2, room_height-100, "Loading ("+string(loaded)+"/"+string(array_length(to_load))+")");
 	}
 }

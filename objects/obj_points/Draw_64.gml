@@ -2,7 +2,7 @@ if (room == rm_mission_one) {
 	draw_set_alpha(1);
 	draw_set_color(c_white);
 	draw_set_halign(fa_center);
-	draw_set_font(Font3);
+	draw_set_font(font_angular);
 	// Headers
 	draw_text(264, room_height*0.25, "POINTS:");
 	draw_text(264, room_height*0.50, "HIGH SCORE:");

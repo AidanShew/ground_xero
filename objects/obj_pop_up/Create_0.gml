@@ -14,9 +14,24 @@ enum DISPLAY {
 	OPTIONS,
 	CAREER,
 	GUILTS,
+	VERSE,
 	DESTROY,
 	TRANS
 }
+
+enum VERSE {
+	ONE = 1,
+	TWO,
+	THREE
+}
+
+verses = [
+"This is sample text for verse one of the Book of Guilts, a fictional additional book of the Christian Holy Bible. "+ 
+"Verses from the Book of Guilts will help to explain more about this mysterious, dying world."
+	];
+
+alpha_box = 0;
+alpha_text = 0;
 
 buttons = [];
 
@@ -24,3 +39,5 @@ button_pad = 25;
 
 next_state = noone;
 state = DISPLAY.TRANS;
+verse_state = noone;
+

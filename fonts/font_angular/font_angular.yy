@@ -1,6 +1,6 @@
 {
   "$GMFont":"",
-  "%Name":"Font3",
+  "%Name":"font_angular",
   "AntiAlias":1,
   "applyKerning":0,
   "ascender":12,
@@ -116,7 +116,7 @@
   "last":0,
   "lineHeight":15,
   "maintainGms1Font":false,
-  "name":"Font3",
+  "name":"font_angular",
   "parent":{
     "name":"Fonts",
     "path":"folders/Fonts.yy",

@@ -1,5 +1,5 @@
 depth = -100
-x_speed=3;
+x_speed=1;
 
 messages=ds_list_create();
 message1="Welcome to the Far From Eden: Ground Xero Dev Build!";

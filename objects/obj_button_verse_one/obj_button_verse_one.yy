@@ -1,0 +1,45 @@
+{
+  "$GMObject":"",
+  "%Name":"obj_button_verse_one",
+  "eventList":[
+    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":4,"eventType":6,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
+  ],
+  "managed":true,
+  "name":"obj_button_verse_one",
+  "overriddenProperties":[
+    {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_static_buton","path":"objects/obj_static_buton/obj_static_buton.yy",},"propertyId":{"name":"button_text","path":"objects/obj_static_buton/obj_static_buton.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"VERSE ONE",},
+  ],
+  "parent":{
+    "name":"Verse Buttons",
+    "path":"folders/Objects/Menu Buttons/Verse Buttons.yy",
+  },
+  "parentObjectId":{
+    "name":"obj_static_buton",
+    "path":"objects/obj_static_buton/obj_static_buton.yy",
+  },
+  "persistent":false,
+  "physicsAngularDamping":0.1,
+  "physicsDensity":0.5,
+  "physicsFriction":0.2,
+  "physicsGroup":1,
+  "physicsKinematic":false,
+  "physicsLinearDamping":0.1,
+  "physicsObject":false,
+  "physicsRestitution":0.1,
+  "physicsSensor":false,
+  "physicsShape":1,
+  "physicsShapePoints":[],
+  "physicsStartAwake":true,
+  "properties":[
+    {"$GMObjectProperty":"v2","%Name":"button_text_alt","filters":[],"listItems":[],"multiselect":false,"name":"button_text_alt","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"BACK","varType":2,},
+  ],
+  "resourceType":"GMObject",
+  "resourceVersion":"2.0",
+  "solid":false,
+  "spriteId":null,
+  "spriteMaskId":{
+    "name":"spr_button",
+    "path":"sprites/spr_button/spr_button.yy",
+  },
+  "visible":false,
+}

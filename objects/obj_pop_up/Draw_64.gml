@@ -1,4 +1,4 @@
-draw_set_alpha(0.75);
+draw_set_alpha(alpha_box);
 draw_set_color(c_black);
 draw_rectangle(x1, y1, x2, y2, false);
 draw_set_color(c_white);
@@ -8,15 +8,34 @@ draw_rectangle_colour(x1, y1, x2, y2, c_black, c_black, c_black, c_black, false)
 draw_rectangle_colour(x1, y1, x2, y2, c_white, c_white, c_white, c_white, true);
 
 if (state == DISPLAY.CAREER) {
-	draw_set_alpha(1);
+	draw_set_alpha(alpha_text);
 	draw_set_halign(fa_center);
 	draw_set_valign(fa_middle);
-	draw_set_font(ft_debug);
+	draw_set_font(font_debug);
 	
 	draw_text(room_width/2, (room_height*0.65) + ((button_pad)), "HIGH SCORE: "+string(obj_file.player_data.high_score));
 	draw_text(room_width/2, (room_height*0.65) + ((button_pad)*3), "BEST CHAIN: "+string(obj_file.player_data.chain));
 	
 }
+
+//Verse Text
+if (state == DISPLAY.VERSE) {
+	draw_set_alpha(alpha_text);
+	draw_set_halign(fa_center);
+	draw_set_valign(fa_middle);
+	draw_set_font(font_debug_big);
+	
+	var y1_verse_target = room_height*0.25;
+	var x1_verse_target = room_width*0.15;
+	var x2_verse_target = room_width*0.85;
+	
+	switch (verse_state) {
+		case (1):
+			draw_text_ext(room_width*0.5, room_height*0.5, verses[0], 40, ((room_width*0.85)-(room_width*0.15)) );
+		break;
+	}	
+}
+
 
 //Button Text
 for (var i = 0; i < array_length(buttons); i++) {
@@ -29,10 +48,10 @@ for (var i = 0; i < array_length(buttons); i++) {
 			draw_set_color(c_black);
 		}
 	
-		draw_set_alpha(1);
+		draw_set_alpha(alpha_text);
 		draw_set_halign(fa_center);
 		draw_set_valign(fa_middle);
-		draw_set_font(ft_debug);
+		draw_set_font(font_debug);
 		
 		// Controls Button
 		if (instance_exists(obj_button_controls) && curr.id == obj_button_controls.id) {
@@ -43,6 +62,18 @@ for (var i = 0; i < array_length(buttons); i++) {
 		// Career Button
 		else if (instance_exists(obj_button_career) && curr.id == obj_button_career.id) {
 			if (state == DISPLAY.CAREER) draw_text(curr.x, curr.y, curr.button_text_alt);
+			else draw_text(curr.x, curr.y, curr.button_text);
+		}
+		
+		// Guilts Button
+		else if (instance_exists(obj_button_guilts) && curr.id == obj_button_guilts.id) {
+			if (state == DISPLAY.GUILTS) draw_text(curr.x, curr.y, curr.button_text_alt);
+			else draw_text(curr.x, curr.y, curr.button_text);
+		}
+		
+		// Verse Button
+		else if (instance_exists(obj_button_verse_one) && curr.id == obj_button_verse_one.id) {
+			if (state == DISPLAY.VERSE) draw_text(curr.x, curr.y, curr.button_text_alt);
 			else draw_text(curr.x, curr.y, curr.button_text);
 		}
 		
