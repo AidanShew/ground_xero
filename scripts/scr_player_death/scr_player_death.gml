@@ -4,23 +4,16 @@ function scr_player_death(){
 		
 		obj_file.player_data.high_score = obj_points.high_score;
 		
-		var struct_json = json_stringify(obj_file.player_data);
-		var player_file = file_text_open_write("player_profile.json");
-		file_text_write_string(player_file, struct_json);
-		file_text_close(player_file);
+		scr_save();
 		
-		show_debug_message("FILE SAVE: New High Score Saved.");
+		show_debug_message("....New High Score Saved.");
 	}
 	
 	if (obj_points.chain > obj_file.player_data.chain) {
 		obj_file.player_data.chain = obj_points.chain;
+		scr_save();
 		
-		var struct_json = json_stringify(obj_file.player_data);
-		var player_file = file_text_open_write("player_profile.json");
-		file_text_write_string(player_file, struct_json);
-		file_text_close(player_file);
-		
-		show_debug_message("FILE SAVE: New Chain Record Saved.");
+		show_debug_message("....New Chain Record Saved.");
 	}
 	
 	obj_points.points = 1;

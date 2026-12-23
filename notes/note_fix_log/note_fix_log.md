@@ -1,5 +1,13 @@
 # Fix Log
 This is where I will document major changes/adjustments for each update in greater detail.
+##### 12-23-2026:
+- Added individual verse buttons to Guilts screen.
+	- Verse 1 can now be unlocked (But it's still a place holder).
+- Added ending screen after beating Treclops, will display stats.
+- Adjusted positioning of main menu options.
+- Added explosion sprite when soldiers are killed.
+- Optimized code.
+
 ##### 12-22-2026:
 - Added Book of Guilts Screen:
 	- Will act as an achievement system of sorts.

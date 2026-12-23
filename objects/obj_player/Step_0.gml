@@ -117,6 +117,7 @@ if (ctrl_fire && fire_counter++ >= 5 && !megadrive) {
 	// For loop runs twice, results in two bullets at once, one for each side of the ship.
 	for (var i=0; i<2; i++) {
 		var bullet = instance_create_layer(i==0 ? x-20 : x+20, y-100, "Instances",obj_bullet_player);
+		bullets_fired += 1;
 		
 		// bullet sprite is set to either red or blue selection.
 		bullet.sprite_index=red ? red_sprite : blue_sprite;

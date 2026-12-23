@@ -14,6 +14,7 @@ if (other.red == self.red) {
 
 if (enemy_health<=0) {
 	obj_points.points += 50;
+	obj_points.enemies_killed += 1;
 	
 	if (move_type==MOVE.REVOLVER_RIGHT) {
 		array_delete(obj_controller_revolver_right.revolver_soldiers, array_get_index(obj_controller_revolver_right.revolver_soldiers, id), 1);
@@ -25,8 +26,7 @@ if (enemy_health<=0) {
 	var bullet_p = instance_create_layer(x,y,"Instances", obj_bullet_collect_parent);
 	bullet_p.red = red;	
 	
-	if (!red) show_debug_message("NOT RED")
-	else show_debug_message("RED")
+	instance_create_layer(x,y,"Instances", obj_explosion);
 	
 	instance_destroy(self);
 }

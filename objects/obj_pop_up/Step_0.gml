@@ -10,12 +10,16 @@ var y1_target = room_height*0.65;
 var x2_target = room_width*0.65;
 var y2_target = (y1_target) + (button_pad*num_buttons)
 
+// Controls "fade-in" effect for the box in which the buttons are surrounded.
 alpha_box = clamp(alpha_box+0.025, 0, 0.75);
+
+// ts (Text Speed): Rate at which text alpha should increment.
+var ts = alpha_text+0.08;
 
 switch (state) {
 	// For Main Menu: 
 	case (DISPLAY.MAIN_OPTIONS):
-		if (x1==x1_target) alpha_text = clamp(alpha_text+0.025, 0, 1);
+		if (x1 == x1_target) alpha_text = clamp(ts, 0, 1);
 		
 		//	----- Create Box -----
 	
@@ -62,7 +66,7 @@ switch (state) {
 	
 	// For Controls Screen: 
 	case (DISPLAY.HELP):
-		if (x1==x1_target) alpha_text = clamp(alpha_text+0.025, 0, 1);
+		if (x1==x1_target) alpha_text = clamp(ts, 0, 1);
 		//	----- Create Box -----
 		var y1_options_target= room_height*0.5;
 		var y2_options_target = (y1_options_target) + (button_pad*num_buttons)
@@ -120,7 +124,7 @@ switch (state) {
 	
 	// For Career Display: 
 	case (DISPLAY.CAREER):
-		if (x1==x1_target) alpha_text = clamp(alpha_text+0.025, 0, 1);
+		if (x1==x1_target) alpha_text = clamp(ts, 0, 1);
 		
 		//	----- Create Box -----
 		var y2_career_target = (y1_target) + (button_pad*8)
@@ -145,9 +149,9 @@ switch (state) {
 	
 	// For Guilts:
 	case (DISPLAY.GUILTS):
-		if (x1==x1_target) alpha_text = clamp(alpha_text+0.025, 0, 1);
+		if (x1==x1_target) alpha_text = clamp(ts, 0, 1);
 		
-		var y2_guilts_target = (y1_target) + (button_pad*8);
+		var y2_guilts_target = (y1_target) + (button_pad*10);
 		//var y1_guilts_target = room_height*0.25;
 		//var x1_guilts_target = room_width*0.15;
 		//var x2_guilts_target = room_width*0.85;
@@ -163,8 +167,23 @@ switch (state) {
 			array_push(buttons, obj_button_verse_one);
 		}
 		
+		if (!instance_exists(obj_button_verse_two)) {
+			instance_create_layer(room_width/2, (y1_target) + (button_pad*3), "Instances", obj_button_verse_two);
+			array_push(buttons, obj_button_verse_two);
+		}
+		
+		if (!instance_exists(obj_button_verse_three)) {
+			instance_create_layer(room_width/2, (y1_target) + (button_pad*5), "Instances", obj_button_verse_three);
+			array_push(buttons, obj_button_verse_three);
+		}
+		
+		if (!instance_exists(obj_button_verse_four)) {
+			instance_create_layer(room_width/2, (y1_target) + (button_pad*7), "Instances", obj_button_verse_four);
+			array_push(buttons, obj_button_verse_four);
+		}
+		
 		if (!instance_exists(obj_button_guilts)) {
-			instance_create_layer(room_width/2, (y1_target) + (button_pad*7), "Instances", obj_button_guilts);
+			instance_create_layer(room_width/2, (y1_target) + (button_pad*9), "Instances", obj_button_guilts);
 			array_push(buttons, obj_button_guilts);
 		}
 	break;
@@ -175,7 +194,7 @@ switch (state) {
 	
 	// For Verses:
 	case (DISPLAY.VERSE):		
-		var y2_verse_target = (y1_target) + (button_pad*10);
+		var y2_verse_target = (y1_target) + (button_pad*8);
 		var y1_verse_target = room_height*0.25;
 		var x1_verse_target = room_width*0.15;
 		var x2_verse_target = room_width*0.85;
@@ -185,7 +204,7 @@ switch (state) {
 		x2 = clamp(x2+pu_speed, x2, x2_verse_target);
 		y2 = clamp(y2+pu_speed, y2, y2_verse_target);
 		
-		if (x1==x1_verse_target) alpha_text = clamp(alpha_text+0.025, 0, 1);
+		if (x1==x1_verse_target) alpha_text = clamp(ts, 0, 1);
 		
 		//	----- Create Buttons -----
 		if (!instance_exists(obj_button_verse_one)) {
@@ -200,7 +219,37 @@ switch (state) {
 	
 	// For Death Screen:
 	case (DISPLAY.DEATH):
-		if (x1==x1_target) alpha_text = clamp(alpha_text+0.025, 0, 1);
+		if (x1==x1_target) alpha_text = clamp(ts, 0, 1);
+		
+		// ----- Create Box -----
+		
+		x1 = clamp(x1-pu_speed, x1_target, x1);
+		y1 = clamp(y1-pu_speed, y1_target, y1);
+		x2 = clamp(x2+pu_speed, x2, x2_target);
+		y2 = clamp(y2+pu_speed, y2, y2_target);
+		
+		//	----- Create Buttons -----
+		
+		if (!instance_exists(obj_button_respawn)) {
+			instance_create_layer(room_width/2, (y1_target) + ((button_pad)), "Instances", obj_button_respawn);
+			array_push(buttons, obj_button_respawn);
+		}
+		if (!instance_exists(obj_button_menu)) {
+			instance_create_layer(room_width/2, (y1_target) + ((button_pad)*3), "Instances", obj_button_menu);
+			array_push(buttons, obj_button_menu);
+		}
+		if (!instance_exists(obj_button_quit)) {
+			instance_create_layer(room_width/2, (y1_target) + (button_pad*5), "Instances", obj_button_quit);
+			array_push(buttons, obj_button_quit);
+		}
+	break;
+	
+	
+	
+	
+	// For End of Game Screen:
+	case (DISPLAY.END):
+		if (x1==x1_target) alpha_text = clamp(ts, 0, 1);
 		
 		// ----- Create Box -----
 		
@@ -230,7 +279,7 @@ switch (state) {
 	
 	// For Options Screen: 
 	case (DISPLAY.OPTIONS):
-		if (x1==x1_target) alpha_text = clamp(alpha_text+0.025, 0, 1);
+		if (x1==x1_target) alpha_text = clamp(ts, 0, 1);
 		
 		//	----- Create Box -----
 		
@@ -261,7 +310,7 @@ switch (state) {
 	
 	// For Pause Screen: 
 	case (DISPLAY.PAUSE):
-		if (x1==x1_target) alpha_text = clamp(alpha_text+0.025, 0, 1);
+		if (x1==x1_target) alpha_text = clamp(ts, 0, 1);
 		//	----- Create Box -----
 		
 		x1 = clamp(x1-pu_speed, x1_target, x1);

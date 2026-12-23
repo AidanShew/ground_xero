@@ -10,8 +10,8 @@
   "name":"obj_battle_feed",
   "overriddenProperties":[],
   "parent":{
-    "name":"Background Processes",
-    "path":"folders/Objects/Background Processes.yy",
+    "name":"Currently Unused",
+    "path":"folders/Objects/Background Processes/Currently Unused.yy",
   },
   "parentObjectId":null,
   "persistent":false,

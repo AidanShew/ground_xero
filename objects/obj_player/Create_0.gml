@@ -27,6 +27,7 @@ image_speed = 1;
 //Bullets
 bullet_amplitude=20;
 fire_counter=0;
+bullets_fired = 0;
 
 //Multiplier
 multiplier = 1;

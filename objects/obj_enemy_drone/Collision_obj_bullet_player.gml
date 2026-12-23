@@ -8,5 +8,7 @@ audio_play_sound(sound, 1, false);
 
 if (enemy_health <= 0) {
 	obj_points.points += 10;
+	obj_points.enemies_killed += 1;
+	
 	instance_destroy(self);
 }

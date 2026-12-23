@@ -21,6 +21,11 @@ else {
 		high_score: 0,
 		chain: 0,
 		
+		achieve_one: false,
+		achieve_two: false,
+		achieve_three: false,
+		achieve_four: false,
+		
 		fireismouse: false,
 		switchismouse: false,
 		upismouse: false,

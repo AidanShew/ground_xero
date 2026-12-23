@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"scr_game_end",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"scr_game_end",
+  "parent":{
+    "name":"Misc.",
+    "path":"folders/Scripts/Misc..yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

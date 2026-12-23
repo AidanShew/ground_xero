@@ -1,8 +1,9 @@
 depth=1;
-//scr_create_tracer_section();
-treclops_spawned = false;
 
-scr_tre_intro(obj_playground);
+//scr_create_tracer_section();
+//treclops_spawned = false;
+
+//scr_tre_intro(obj_playground);
 
 //scr_create_trio();
 
